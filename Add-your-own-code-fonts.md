@@ -10,4 +10,6 @@
 7. Place it in your TMP Fonts folder (Default is "Resources/Fonts & Materials")
 8. Select it as the code font in the MarkdownFormatter component
 
+If no font is selected it will default to the Consolas font included in the package
+
 For more info on the TMP Fonts Folder check out [Unity Documentation](https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/Settings.html#default-font-asset)
