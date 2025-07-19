@@ -8,5 +8,6 @@
 5. (Optional) Tweak any other settings you might want to change
 6. Save your created TMP_Font Asset
 7. Place it in your TMP Fonts folder (Default is "Resources/Fonts & Materials")
+8. Select it as the code font in the MarkdownFormatter component
 
 For more info on the TMP Fonts Folder check out [Unity Documentation](https://docs.unity3d.com/Packages/com.unity.textmeshpro@4.0/manual/Settings.html#default-font-asset)
